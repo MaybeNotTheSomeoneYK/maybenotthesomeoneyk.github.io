@@ -2,8 +2,20 @@
   "title": "Scriptr",
   "content": {
     "0": {
+      "header": "Greetings",
+      "content": "It's me, Note, aka Thanawat C. on chess.com\nI also make Roblox tools and games"
+    }
+    "1": {
       "header": "Who am i?",
-      "content": "That's... a good question (maybe??) I am Note, now known as Scriptr or known_a\nYou may ask \"but why known_a??\", \"but why scriptr??\" BECAUSE I SAID SO"
+      "content": "Name: Thanawat C. (Note)\nNationality: Thailand\nAge: 13 (Born on July 30th 2013)\nAka(s): Note, Thanawat, known, unknown, known_a, unknown_z, note.theluaugod, TheyCalledMe_Note, note5Gggg, F4KE_N0TE, Scriptr, Scriptr's Admin Foundation"
+    }
+    "2": {
+      "header": "Current Interests",
+      "content": "- Roblox Scripting\n- Vocaloid musics\n- Chess\n- Scratch/Turbowarp"
+    }
+    "3": {
+      "header": "Featured Projects",
+      "content": "UNDER CONSTRUCTION DONT LOOK"
     }
   }
 }
