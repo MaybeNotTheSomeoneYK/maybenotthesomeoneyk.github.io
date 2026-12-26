@@ -19,7 +19,7 @@ The Bot is provided **"as is"** without guarantees of uptime, speed, or delivery
 <div align="center">
   <p>
     <a href="#top">Back to top</a> •
-    <a href="https://github.com">Privacy Policy</a>
+    <a href="https://maybenotthesomeoneyk.github.io/discordbot/sahg/docs/privacy">Privacy Policy</a>
   </p>
   <sub>Ownership held by <a href="https://github.com/MaybeNotTheSomeoneYK">Scriptr (aka Dashie)</a></sub>
 </div>
