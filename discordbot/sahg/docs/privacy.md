@@ -8,7 +8,7 @@ The Bot only collects a tiny amount of data from your server, as listed below:
 The Bot never collects or stores your message history, direct messages, or personal user data. (Note: While the Bot does not log messages, the developer may still naturally see messages sent in shared public channels like any regular Discord user.)
 
 ## 2. How Data Is Used
-The Data allows The Bot to remember where to send The Associated Project's incoming updates. The Data will never be sold, shared, or transfered to third parties.
+The Data allows The Bot to remember where to send The Associated Project's incoming updates. The Data will never be sold, shared, or transferred to third parties.
 
 ## 3. Data Removal
 Server Administrators may remove their server's information from The Bot's storage by using `/unfollow` or removing the Bot from the server.
