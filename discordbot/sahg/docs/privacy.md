@@ -18,7 +18,7 @@ Server Administrators may remove their server's information from The Bot's stora
 <div align="center">
   <p>
     <a href="#top">Back to top</a> •
-    <a href="https://github.com">Privacy Policy</a>
+    <a href="https://maybenotthesomeoneyk.github.io/discordbot/sahg/docs/tou">Terms of Use</a>
   </p>
   <sub>Ownership held by <a href="https://github.com/MaybeNotTheSomeoneYK">Scriptr (aka Dashie)</a></sub>
 </div>
