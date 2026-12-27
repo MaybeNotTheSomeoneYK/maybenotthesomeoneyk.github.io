@@ -14,7 +14,7 @@ or if u wanna put the bot in ur collection of My Apps just click [here](https://
 
 <div align="center">
   <p>
-    <a href="#top">Back to top</a> •
+    <a href="#top">Back to top</a>
   </p>
   <sub>Ownership held by <a href="https://github.com/MaybeNotTheSomeoneYK">Scriptr (aka Dashie)</a></sub>
 </div>
