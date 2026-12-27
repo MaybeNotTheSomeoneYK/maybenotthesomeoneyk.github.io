@@ -12,8 +12,7 @@ The Bot never collects or stores your message history, direct messages, or perso
 The Data allows The Bot to remember where to send The Associated Project's incoming updates and who is blacklisted. The Data will never be sold, shared, or transferred to third parties.
 
 ## 3. Data Removal
-Server Administrators may remove their server's information from The Bot's storage by using `/unfollow` or removing the Bot from the server.
-User IDs are stored strictly for blacklisting and are not removed automatically. To request removal of a blacklisted User ID, you must submit an appeal to the developer.
+Server Administrators may remove their server's information from The Bot's storage by using `/unfollow` or removing the Bot from the server. User IDs are stored strictly for blacklisting and are not removed automatically. To request removal of a blacklisted User ID, you must submit an appeal to the developer.
 
 ---
 
