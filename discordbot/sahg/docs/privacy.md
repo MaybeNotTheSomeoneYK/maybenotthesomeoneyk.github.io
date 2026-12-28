@@ -13,6 +13,7 @@ The Bot only collects a tiny amount of data from your server, as listed below:
 - **Server Guild ID:** Allows the Bot to remember your server's settings.
 - **Channel ID:** Allows the Bot to know where to forward incoming updates from [Scriptr's Admin](https://github.com/MaybeNotTheSomeoneYK/ScriptrsAdmin) ("The Associated Project").
 - **User ID:** Allows the Bot to refuse to function when a blacklisted user runs a command.
+
 The Bot does not collect or store message history, direct messages, or other personal information beyond the Discord identifiers explicitly listed in this policy. (Note: While the Bot does not log messages, the developer may still naturally see messages sent in shared public channels like any regular Discord user.)
 
 ## 2. How Data Is Used
