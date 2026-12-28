@@ -1,9 +1,10 @@
 # My Information
-## Greetings
+## <p align="center"> Greetings </p>
 It's me, Note, aka Thanawat C. on chess.com
 
 I also make Roblox tools and games
-## Who Am I?
+
+## <p align="center"> Who Am I? </p>
 Name: Thanawat C. (Note)
 
 Nationality: Thailand
@@ -24,7 +25,14 @@ Aka(s):
 - Scriptr
 - Scriptr's Admin Foundation
 - Dashie
-## Current Interests
+
+## <p align="center"> Current Interests </p>
+- Roblox Scripting
+- Vocaloid musics
+- Chess
+- Scratch
+
+## <p align="center"> Featured Projects </p>
 - [MNTSYKScripts](https://github.com/MaybeNotTheSomeoneYK/MNTSYKScripts)
 - [Scriptr's Admin](https://github.com/MaybeNotTheSomeoneYK/ScriptrsAdmin)
 - [SAHG Bot](https://maybenotthesomeoneyk.github.io/discordbot/sahg/home)
