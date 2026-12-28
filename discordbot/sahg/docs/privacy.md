@@ -5,6 +5,7 @@
     </small>
 </footer>
 
+
 By interacting with **Scriptr's Admin Help & Guide** ("The Bot"), you agree to how data is handled as described in this Privacy Policy.
 
 ## 1. Data Collected
