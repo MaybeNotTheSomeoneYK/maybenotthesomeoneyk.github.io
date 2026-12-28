@@ -1,4 +1,11 @@
 # Terms of Use
+<footer>
+    <small>
+        <a href="/discordbot/sahg/home">&lt; Home</a>
+    </small>
+</footer>
+
+
 By interacting with **Scriptr's Admin Help & Guide** ("The Bot"), you agree to follow these *Terms of Use*. If you do not agree, the developer reserves the right to block your access to the Bot and remove it from your server.
 
 ## 1. Platform Rules
