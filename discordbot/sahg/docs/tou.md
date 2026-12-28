@@ -30,3 +30,4 @@ The Bot is provided **"as is"** without guarantees of uptime, speed, or delivery
   </p>
   <sub>Ownership held by <a href="https://github.com/MaybeNotTheSomeoneYK">Scriptr (aka Dashie)</a></sub>
 </div>
+ 
